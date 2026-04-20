@@ -17,8 +17,9 @@ android {
         versionName "1.0"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
 
-        // Base URL — Wireless LAN IP address
-        buildConfigField "String", "BASE_URL", '"http://10.221.77.247:5000/api/v1/"'
+        // Base URL — Use 10.0.2.2 for Android emulator (maps to host localhost)
+        // For physical device testing, replace with your LAN IP
+        buildConfigField "String", "BASE_URL", '"http://10.0.2.2:5000/api/v1/"'
     }
 
     buildTypes {
