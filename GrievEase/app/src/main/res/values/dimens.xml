@@ -1,0 +1,97 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Spacing -->
+    <dimen name="spacing_xs">4dp</dimen>
+    <dimen name="spacing_sm">8dp</dimen>
+    <dimen name="spacing_md">12dp</dimen>
+    <dimen name="spacing_lg">16dp</dimen>
+    <dimen name="spacing_xl">20dp</dimen>
+    <dimen name="spacing_xxl">24dp</dimen>
+    <dimen name="spacing_xxxl">32dp</dimen>
+
+    <!-- Card Radius -->
+    <dimen name="card_radius">20dp</dimen>
+    <dimen name="card_radius_sm">16dp</dimen>
+    <dimen name="card_radius_lg">28dp</dimen>
+
+    <!-- Button Radius -->
+    <dimen name="button_radius">14dp</dimen>
+    <dimen name="chip_radius">8dp</dimen>
+    <dimen name="fab_radius">18dp</dimen>
+
+    <!-- Button Heights -->
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="button_height_sm">48dp</dimen>
+    <dimen name="button_height_xs">40dp</dimen>
+
+    <!-- Font Sizes -->
+    <dimen name="text_h1">28sp</dimen>
+    <dimen name="text_h2">22sp</dimen>
+    <dimen name="text_h3">18sp</dimen>
+    <dimen name="text_h4">16sp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_small">11sp</dimen>
+    <dimen name="text_button">15sp</dimen>
+    <dimen name="text_giant">48sp</dimen>
+    <dimen name="text_large_number">36sp</dimen>
+
+    <!-- Icon Sizes -->
+    <dimen name="icon_xs">16dp</dimen>
+    <dimen name="icon_sm">24dp</dimen>
+    <dimen name="icon_md">32dp</dimen>
+    <dimen name="icon_lg">36dp</dimen>
+    <dimen name="icon_xl">40dp</dimen>
+    <dimen name="icon_xxl">48dp</dimen>
+
+    <!-- Avatar Sizes -->
+    <dimen name="avatar_sm">36dp</dimen>
+    <dimen name="avatar_md">44dp</dimen>
+    <dimen name="avatar_lg">52dp</dimen>
+    <dimen name="avatar_xl">64dp</dimen>
+    <dimen name="avatar_xxl">100dp</dimen>
+
+    <!-- Header Heights -->
+    <dimen name="header_collapsed">56dp</dimen>
+    <dimen name="header_expanded">220dp</dimen>
+    <dimen name="splash_blob_height">280dp</dimen>
+    <dimen name="profile_header_height">240dp</dimen>
+
+    <!-- Lottie Sizes -->
+    <dimen name="lottie_splash">200dp</dimen>
+    <dimen name="lottie_login">160dp</dimen>
+    <dimen name="lottie_otp">140dp</dimen>
+    <dimen name="lottie_success">220dp</dimen>
+    <dimen name="lottie_empty">180dp</dimen>
+
+    <!-- Stat Card -->
+    <dimen name="stat_card_width">160dp</dimen>
+    <dimen name="stat_card_height">110dp</dimen>
+    <dimen name="action_card_width">160dp</dimen>
+    <dimen name="action_card_height">100dp</dimen>
+    <dimen name="subject_card_width">180dp</dimen>
+    <dimen name="subject_card_height">120dp</dimen>
+
+    <!-- OTP Box -->
+    <dimen name="otp_box_width">52dp</dimen>
+    <dimen name="otp_box_height">64dp</dimen>
+    <dimen name="otp_box_radius">12dp</dimen>
+
+    <!-- Misc -->
+    <dimen name="divider_height">1dp</dimen>
+    <dimen name="stripe_width">4dp</dimen>
+    <dimen name="stripe_width_lg">6dp</dimen>
+    <dimen name="elevation_sm">2dp</dimen>
+    <dimen name="elevation_md">4dp</dimen>
+    <dimen name="elevation_lg">6dp</dimen>
+    <dimen name="elevation_xl">8dp</dimen>
+    <dimen name="elevation_xxl">16dp</dimen>
+    <dimen name="progress_height">6dp</dimen>
+    <dimen name="progress_height_lg">8dp</dimen>
+    <dimen name="circle_indicator_size">100dp</dimen>
+    <dimen name="attachment_size">80dp</dimen>
+    <dimen name="chat_bubble_max_width">280dp</dimen>
+    <dimen name="chat_bubble_radius">18dp</dimen>
+    <dimen name="bottom_sheet_radius">28dp</dimen>
+    <dimen name="search_bar_radius">28dp</dimen>
+</resources>

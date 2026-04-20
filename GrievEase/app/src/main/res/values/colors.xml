@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Palette - Modern Electric Blue/Violet -->
+    <color name="primary">#625AFF</color>
+    <color name="primary_light">#F5F4FF</color>
+    <color name="primary_dark">#4B43D4</color>
+    <color name="primary_variant">#827AFF</color>
+
+    <!-- Glass colors -->
+    <color name="glass_white">#BCFFFFFF</color>
+    <color name="glass_white_heavy">#E6FFFFFF</color>
+    <color name="glass_border">#33FFFFFF</color>
+
+    <!-- Accent Colors -->
+    <color name="accent_coral">#FF5C8D</color>
+    <color name="accent_coral_light">#FFF0F4</color>
+
+    <!-- Semantic Colors -->
+    <color name="success">#00E676</color>
+    <color name="success_light">#EDFFF6</color>
+    <color name="warning">#FFAB40</color>
+    <color name="warning_light">#FFF7EE</color>
+    <color name="danger">#FF5252</color>
+    <color name="danger_light">#FFF5F5</color>
+
+    <!-- Neutral Colors -->
+    <color name="background">#FAFBFF</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_variant">#F2F4F7</color>
+    <color name="text_primary">#0F172A</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="divider">#F1F5F9</color>
+
+    <!-- Status Colors -->
+    <color name="status_pending">#FFB84C</color>
+    <color name="status_pending_bg">#FFF8EC</color>
+    <color name="status_inprogress">#625AFF</color>
+    <color name="status_inprogress_bg">#F5F4FF</color>
+    <color name="status_resolved">#00D4A1</color>
+    <color name="status_resolved_bg">#E8FDF8</color>
+
+    <!-- Priority Colors -->
+    <color name="priority_high">#FF5252</color>
+    <color name="priority_medium">#FFB84C</color>
+    <color name="priority_low">#00D4A1</color>
+
+    <!-- Transparency variants -->
+    <color name="white">#FFFFFF</color>
+    <color name="white_80">#CCFFFFFF</color>
+    <color name="white_70">#B3FFFFFF</color>
+    <color name="white_60">#99FFFFFF</color>
+    <color name="white_40">#66FFFFFF</color>
+    <color name="white_30">#4DFFFFFF</color>
+    <color name="white_20">#33FFFFFF</color>
+    <color name="black">#000000</color>
+    <color name="transparent">#00000000</color>
+
+    <!-- Gradient colors - Multi-step Vibrant -->
+    <color name="gradient_start">#625AFF</color>
+    <color name="gradient_middle">#9E66FF</color>
+    <color name="gradient_end">#FF5C8D</color>
+
+    <!-- Category Colors -->
+    <color name="category_academic">#625AFF</color>
+    <color name="category_infrastructure">#FF5C8D</color>
+    <color name="category_faculty">#00E676</color>
+    <color name="category_general">#FFAB40</color>
+
+    <!-- Material Theme Overrides -->
+    <color name="colorPrimary">#625AFF</color>
+    <color name="colorPrimaryDark">#4B43D4</color>
+    <color name="colorAccent">#FF5C8D</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorSecondary">#FF5C8D</color>
+    <color name="colorOnSecondary">#FFFFFF</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorOnSurface">#0F172A</color>
+    <color name="colorBackground">#FAFBFF</color>
+    <color name="colorOnBackground">#0F172A</color>
+    <color name="colorError">#FF5252</color>
+    <color name="colorOnError">#FFFFFF</color>
+</resources>

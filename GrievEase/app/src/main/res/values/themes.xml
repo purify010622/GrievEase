@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base App Theme -->
+    <style name="Theme.GrievEase" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryDark">@color/primary_dark</item>
+        <item name="colorAccent">@color/accent_coral</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/accent_coral</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorOnSurface">@color/text_primary</item>
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+        <item name="colorError">@color/danger</item>
+        <item name="colorOnError">@color/white</item>
+        <item name="android:statusBarColor">@color/primary</item>
+        <item name="android:navigationBarColor">@color/surface</item>
+        <item name="android:fontFamily">@font/poppins_regular</item>
+        <item name="shapeAppearanceSmallComponent">@style/Shape.GrievEase.Small</item>
+        <item name="shapeAppearanceMediumComponent">@style/Shape.GrievEase.Medium</item>
+        <item name="shapeAppearanceLargeComponent">@style/Shape.GrievEase.Large</item>
+        <item name="bottomSheetDialogTheme">@style/Theme.GrievEase.BottomSheet</item>
+    </style>
+
+    <!-- Splash Theme -->
+    <style name="Theme.GrievEase.Splash" parent="Theme.GrievEase">
+        <item name="android:statusBarColor">@color/transparent</item>
+        <item name="android:navigationBarColor">@color/transparent</item>
+        <item name="android:windowTranslucentStatus">true</item>
+        <item name="android:windowTranslucentNavigation">true</item>
+    </style>
+
+    <!-- BottomSheet Theme -->
+    <style name="Theme.GrievEase.BottomSheet" parent="Theme.Material3.Light.BottomSheetDialog">
+        <item name="bottomSheetStyle">@style/Widget.GrievEase.BottomSheet</item>
+    </style>
+
+    <style name="Widget.GrievEase.BottomSheet" parent="Widget.Material3.BottomSheet">
+        <item name="shapeAppearanceOverlay">@style/Shape.GrievEase.BottomSheet</item>
+    </style>
+
+    <style name="Shape.GrievEase.BottomSheet" parent="">
+        <item name="cornerSizeTopLeft">@dimen/bottom_sheet_radius</item>
+        <item name="cornerSizeTopRight">@dimen/bottom_sheet_radius</item>
+    </style>
+
+    <!-- Shape Appearances -->
+    <style name="Shape.GrievEase.Small" parent="ShapeAppearance.Material3.SmallComponent">
+        <item name="cornerSize">@dimen/chip_radius</item>
+    </style>
+
+    <style name="Shape.GrievEase.Medium" parent="ShapeAppearance.Material3.MediumComponent">
+        <item name="cornerSize">@dimen/button_radius</item>
+    </style>
+
+    <style name="Shape.GrievEase.Large" parent="ShapeAppearance.Material3.LargeComponent">
+        <item name="cornerSize">@dimen/card_radius</item>
+    </style>
+
+</resources>

@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32" />
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.RECEIVE_SMS" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+
+    <application
+        android:name=".GrievEaseApp"
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.GrievEase"
+        android:usesCleartextTraffic="true"
+        tools:targetApi="34">
+
+        <!-- Splash Screen -->
+        <activity
+            android:name=".activities.SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.GrievEase.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Login Screen -->
+        <activity
+            android:name=".activities.LoginActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- OTP Verification -->
+        <activity
+            android:name=".activities.OtpActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Student Main Activity -->
+        <activity
+            android:name=".activities.StudentMainActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <!-- Faculty Main Activity -->
+        <activity
+            android:name=".activities.FacultyMainActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <!-- Admin Main Activity -->
+        <activity
+            android:name=".activities.AdminMainActivity"
+            android:windowSoftInputMode="adjustPan" />
+
+        <!-- Raise Complaint -->
+        <activity
+            android:name=".activities.RaiseComplaintActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Complaint Success -->
+        <activity
+            android:name=".activities.ComplaintSuccessActivity" />
+
+        <!-- Complaint Detail -->
+        <activity
+            android:name=".activities.ComplaintDetailActivity" />
+
+        <!-- Faculty Complaint Detail -->
+        <activity
+            android:name=".activities.FacultyComplaintDetailActivity" />
+
+        <!-- Admin Complaint Detail -->
+        <activity
+            android:name=".activities.AdminComplaintDetailActivity" />
+
+        <!-- Chat Activity -->
+        <activity
+            android:name=".activities.ChatActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Syllabus Detail -->
+        <activity
+            android:name=".activities.SyllabusDetailActivity" />
+
+        <!-- Faculty Raise Complaint -->
+        <activity
+            android:name=".activities.FacultyRaiseComplaintActivity"
+            android:windowSoftInputMode="adjustResize" />
+
+        <!-- Announcements -->
+        <activity
+            android:name=".activities.AnnouncementsActivity" />
+
+        <!-- FCM -->
+        <service
+            android:name=".services.GrievEaseMessagingService"
+            android:exported="false">
+            <intent-filter>
+                <action android:name="com.google.firebase.MESSAGING_EVENT" />
+            </intent-filter>
+        </service>
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_icon"
+            android:resource="@drawable/ic_notification" />
+
+        <meta-data
+            android:name="com.google.firebase.messaging.default_notification_color"
+            android:resource="@color/primary" />
+
+    </application>
+
+</manifest>
